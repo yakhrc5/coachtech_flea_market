@@ -1,0 +1,437 @@
+/* =========================
+出品画面全体
+========================= */
+.exhibit {
+    width: 100%;
+    background: #ffffff;
+}
+
+.exhibit__inner {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 10px 0 80px;
+}
+
+.exhibit__title {
+    margin: 0 0 43px;
+    text-align: center;
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #000000;
+}
+
+.exhibit__form {
+    width: 100%;
+}
+
+/* =========================
+セクション
+========================= */
+.exhibit__section {
+    margin-top: 36px;
+}
+
+.exhibit__section-head {
+    margin: 0 0 36px;
+}
+
+.exhibit__section-title {
+    margin: 0 0 8px;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+    color: #5f5f5f;
+}
+
+.exhibit__divider {
+    width: 100%;
+    height: 1px;
+    background: #5f5f5f;
+}
+
+.exhibit__block {
+    margin-bottom: 6px;
+}
+
+
+/* =========================
+ラベル・入力共通
+========================= */
+.exhibit__label {
+    display: block;
+    min-height: 30px;
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    color: #000000;
+}
+
+.exhibit__input,
+.exhibit__textarea {
+    width: 100%;
+    border: 1px solid #5f5f5f;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #000000;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.exhibit__input {
+    height: 45px;
+    padding: 0 12px;
+}
+
+.exhibit__textarea {
+    min-height: 125px;
+    padding: 10px 12px;
+    line-height: 1.4;
+    resize: vertical;
+}
+
+.exhibit__input:focus,
+.exhibit__textarea:focus,
+.exhibit-select__trigger:focus {
+    outline: none;
+}
+
+/* =========================
+エラーメッセージ
+========================= */
+
+.exhibit__error-area {
+    min-height: 30px;
+    padding-top: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+    line-height: 1;
+    color: #ff5555;
+}
+
+.exhibit__error {
+    margin: 0;
+}
+
+/* =========================
+商品画像
+========================= */
+.exhibit__image-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 150px;
+    padding: 16px;
+    border: 1px dashed #5f5f5f;
+    border-radius: 4px;
+    background: #ffffff;
+}
+
+.exhibit__file-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 165px;
+    height: 43px;
+    padding: 0 16px;
+    border: 2px solid #ff5555;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #ff5655;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.exhibit__file-input {
+    display: none;
+}
+
+/* =========================
+カテゴリー
+========================= */
+.exhibit__fieldset {
+    min-width: 0;
+    margin: 0 0 24px;
+    padding: 0;
+    border: none;
+}
+
+.exhibit__fieldset>.exhibit__label {
+    margin: 0 0 20px;
+}
+
+.exhibit__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px 20px;
+    width: 100%;
+    padding-left: 10px;
+    box-sizing: border-box;
+    margin-bottom: 5px;
+}
+
+.exhibit-chip {
+    display: inline-flex;
+}
+
+.exhibit-chip__input {
+    display: none;
+}
+
+.exhibit-chip__label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 32px;
+    padding: 0 16px;
+    border: 2px solid #ff5655;
+    border-radius: 999px;
+    background: #ffffff;
+    color: #ff5655;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1;
+    cursor: pointer;
+    user-select: none;
+}
+
+.exhibit-chip__input:checked+.exhibit-chip__label {
+    background: #ff5655;
+    color: #ffffff;
+}
+
+/* =========================
+販売価格
+========================= */
+.exhibit-price {
+    position: relative;
+}
+
+.exhibit-price__prefix {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1;
+    color: #000000;
+    pointer-events: none;
+}
+
+.exhibit-price__input {
+    padding-left: 40px;
+    font-size: 16px;
+    line-height: 1;
+    font-family: inherit;
+}
+
+.exhibit-price__input::-webkit-outer-spin-button,
+.exhibit-price__input::-webkit-inner-spin-button {
+    margin: 0;
+    -webkit-appearance: none;
+}
+
+.exhibit-price__input[type="number"] {
+    appearance: textfield;
+    -moz-appearance: textfield;
+
+}
+
+/* =========================
+カスタムドロップダウン
+========================= */
+.exhibit-select {
+    position: relative;
+    width: 100%;
+    font-family: inherit;
+}
+
+.exhibit-select__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 45px;
+    padding: 0 12px;
+    border: 1px solid #5f5f5f;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #000000;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.exhibit-select__trigger-text {
+    font-size: 16px;
+    font-family: inherit;
+    line-height: 1.4;
+    color: #000000;
+}
+
+.exhibit-select__trigger-arrow {
+    width: 0;
+    height: 0;
+    border-top: 8px solid #5f5f5f;
+    border-right: 7px solid transparent;
+    border-left: 7px solid transparent;
+    flex-shrink: 0;
+}
+
+.exhibit-select.is-open .exhibit-select__trigger {
+    border-color: #5f5f5f;
+    box-shadow: none;
+}
+
+.exhibit-select__panel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+    display: none;
+    width: 100%;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    background: #636769;
+    border: 1.5px solid #b1b1b1;
+    box-sizing: border-box;
+}
+
+.exhibit-select.is-open .exhibit-select__panel {
+    display: block;
+}
+
+.exhibit-select__option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 4px 0;
+    border: none;
+    border-radius: 5px;
+    background: transparent;
+    color: #eaeaea;
+    text-align: left;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.exhibit-select__check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 15px;
+    opacity: 0;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.exhibit-select__option-label {
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.exhibit-select__option.is-active {
+    background: #5599eb;
+}
+
+.exhibit-select__option.is-active .exhibit-select__check {
+    opacity: 1;
+}
+
+/* =========================
+送信ボタン
+========================= */
+.exhibit__actions {
+    margin-top: 80px;
+}
+
+.exhibit__submit {
+    width: 100%;
+    height: 60px;
+    border: none;
+    border-radius: 4px;
+    background: #ff5555;
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+}
+
+/* =========================
+タブレット対応
+========================= */
+@media screen and (max-width: 850px) {
+    .exhibit__inner {
+        padding: 40px 24px 72px;
+    }
+
+    .exhibit__title {
+        font-size: 32px;
+    }
+
+    .exhibit__section-title {
+        font-size: 28px;
+    }
+
+    .exhibit__submit {
+        height: 56px;
+        font-size: 24px;
+    }
+}
+
+/* =========================
+スマホ対応
+========================= */
+@media screen and (max-width: 767px) {
+    .exhibit__inner {
+        padding: 32px 16px 64px;
+    }
+
+    .exhibit__title {
+        margin-bottom: 20px;
+        font-size: 28px;
+    }
+
+    .exhibit__section {
+        margin-top: 32px;
+    }
+
+    .exhibit__section-head {
+        margin-bottom: 20px;
+    }
+
+    .exhibit__section-title {
+        font-size: 24px;
+    }
+
+    .exhibit__label {
+        font-size: 15px;
+    }
+
+    .exhibit__chips {
+        gap: 8px;
+    }
+
+    .exhibit-chip__label {
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .exhibit__image-box {
+        min-height: 140px;
+    }
+
+    .exhibit__submit {
+        height: 50px;
+        font-size: 22px;
+    }
+}
